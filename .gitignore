@@ -1,0 +1,89 @@
+# =========================
+# PropIntel - Git Ignore
+# =========================
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+.conda/
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+staticfiles/
+media/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Machine Learning / notebooks
+.ipynb_checkpoints/
+.cache/
+
+# Project archives
+*.zip
+
+# NOTE: backend/ml_models/ is intentionally NOT ignored.
+# Keep trained .pkl files if the application needs them at runtime.
+
+# Node.js / React / Vite
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+
+# Frontend environment files
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage/
+.nox/
+.tox/
+
+# IDE / editors
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Python packaging
+*.egg-info/
+build/
+wheels/
+pip-wheel-metadata/
+
+# Credentials / certificates
+*.pem
+*.key
+*.crt
+secrets/
+credentials/
